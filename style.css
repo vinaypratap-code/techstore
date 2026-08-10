@@ -144,6 +144,9 @@ header h1{
     color: black;
 }
 @media (max-width: 600px) {
+   .product-image{
+    padding: 20px;
+   }
     nav {
         gap: 20px;
     }
@@ -154,11 +157,13 @@ header h1{
     .images {
         display: grid;
         grid-template-columns: repeat(4, 1fr);
+        gap: 10px;
     }
     .images {
     grid-template-columns: 1fr;
     }
     nav {
+        flex-direction: column;
         gap: 50px;
     }
     .btn {
