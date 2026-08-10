@@ -125,7 +125,7 @@ header h1{
     transform: translateY(-3px);
 }
 .ftr {
-    display: grid;
+    display: flex;
     grid-template-columns: repeat(4, 1fr);
     gap: 20px;
     object-fit: contain;
@@ -180,4 +180,7 @@ header h1{
         border: none;
         font-size: large;
     }
+   footer {
+      flex-direction: column;
+   }
 }
